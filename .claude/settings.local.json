@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(swift --version)",
+      "Bash(swift \"contains Duplicate/contains_duplicate.swift\")",
+      "Bash(swift anagram.swift)"
+    ]
+  }
+}
